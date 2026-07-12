@@ -1,0 +1,11 @@
+# Hunter Card - Visa BIN Harvester
+# Developer: LO
+# No external dependencies required
+# Uses Python standard library only
+# Python 3.7+
+
+# Standard libraries used:
+# - random
+# - os
+# - time
+# - sys
