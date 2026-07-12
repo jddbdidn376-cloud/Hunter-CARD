@@ -21,53 +21,41 @@
 
 </div>
 
-## 🎯 الوصف | Description
-
-أداة طرفية متخصصة لتوليد وإدارة بيانات بطاقات Visa. مبنية لعمليات الفريق الأحمر والبحث الأمني والتعليم.
-
-Hunter Card is a specialized terminal tool for generating and managing Visa card data. Built for red team operations, security research, and educational purposes.
-
-## ⚡ المميزات | Features
-
-- 🔴 **Locked BIN Generation** — All cards start with `415464440008`
-- 🔴 **Luhn Valid** — Mathematically valid card numbers
-- 🔴 **Red Hacker Interface** — Full ANSI red theme with boot sequence
-- 🔴 **Card Checker** — Batch validation with status reports
-- 🔴 **Persistent Storage** — Save valid entries automatically
-- 🔴 **Termux Optimized** — Designed for mobile terminal environments
-
-## 📱 التثبيت | Installation
+## 📱 طريقة التثبيت | Installation
 
 ### One-Liner (Termux)
 ```bash
-pkg install python git -y && git clone https://github.com/LO/hunter-card.git && cd hunter-card && chmod +x hunter_card.py && python hunter_card.py
+pkg install python git -y && git clone https://github.com/jddbdidn376-cloud/hunter-card.git && cd hunter-card && chmod +x hunter_card.py && python hunter_card.py
 ```
 
 ### Manual Install
 ```bash
 # Update packages
-pkg update && pkg upgrade
+pkg update && pkg upgrade -y
 
-# Install dependencies
+# Install Python and Git
 pkg install python git -y
 
-# Clone repository
-git clone https://github.com/LO/hunter-card.git
+# Clone the repository
+git clone https://github.com/jddbdidn376-cloud/hunter-card.git
 
-# Enter directory
+# Enter the directory
 cd hunter-card
 
-# Run tool
+# Make executable
+chmod +x hunter_card.py
+
+# Run the tool
 python hunter_card.py
 ```
 
 ### Using Install Script
 ```bash
 chmod +x install.sh
-./install.sh
+bash install.sh
 ```
 
-## 🎮 الاستخدام | Usage
+## 🎮 طريقة التشغيل | Usage
 
 ```bash
 python hunter_card.py
@@ -95,10 +83,6 @@ hunter-card/
 └── LICENSE             # MIT License
 ```
 
-## 🖼️ لقطات | Screenshots
-
-*Red terminal theme, boot sequence, card generation, check results.*
-
 ## ⚠️ إخلاء مسؤولية | Disclaimer
 
 This tool generates **FAKE** card data only. Any misuse is the user's responsibility. For educational and security research purposes.
@@ -106,6 +90,7 @@ This tool generates **FAKE** card data only. Any misuse is the user's responsibi
 ## 👤 المطور | Author
 
 **Developer:** LO  
+**GitHub:** [jddbdidn376-cloud](https://github.com/jddbdidn376-cloud)  
 **Version:** 1.1.0  
 **Platform:** Termux / Linux / Windows
 
